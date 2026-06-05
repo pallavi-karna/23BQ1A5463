@@ -36,3 +36,5 @@ function knapsack(tasks, capacity) {
         selectedTasks
     };
 }
+
+module.exports = { knapsack };
