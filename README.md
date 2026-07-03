@@ -1,32 +1,33 @@
-# Campus Hiring Evaluation Submission
+# AffordMed Campus Hiring Assessment
 
-## Repository Structure
+This repository contains my solutions submitted during the AffordMed campus recruitment technical assessment.
 
-### logging_middleware
+## Projects Included
 
-Custom logging middleware built using Node.js and Axios for sending logs to the evaluation service.
+### 1. Logging Middleware
+A custom logging middleware developed using Node.js and Axios to capture and forward application logs.
 
-### vehicle_maintenance_scheduler
+### 2. Notification Processing System
+A priority-based notification processing application that manages notifications according to their priority and timestamp.
 
-Vehicle maintenance scheduling solution using the Knapsack Dynamic Programming algorithm to maximize total impact within available mechanic hours.
-
-### notification_app
-
-Priority-based notification processing system that sorts notifications based on type and timestamp.
-
-### notification_system_design.md
-
-Notification system design document covering Stages 1 to 6.
+### 3. Vehicle Maintenance Scheduler
+A scheduling solution that allocates maintenance tasks efficiently using the Knapsack Dynamic Programming algorithm to maximize total vehicle maintenance value within available mechanic hours.
 
 ## Technologies Used
 
-* JavaScript
-* Node.js
-* Axios
-* Dynamic Programming
+- JavaScript
+- Node.js
+- Axios
 
-## Author
+## Concepts Demonstrated
 
-Pallavi Karna
+- Backend Development
+- Dynamic Programming
+- API Integration
+- Middleware
+- Problem Solving
+- Algorithm Design
 
-Roll Number: 23BQ1A5463
+## Note
+
+This repository was created as part of the AffordMed Campus Hiring Technical Assessment.
